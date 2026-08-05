@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+xgboost
+pymongo
+fastapi
+uvicorn
+dill
+pyyaml
+python-dotenv
+jinja2
+python-multipart
+scipy

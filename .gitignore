@@ -1,0 +1,29 @@
+# Virtual Environments
+venv/
+env/
+python=3.13/
+.dist/
+*.egg-info/
+dist/
+build/
+
+# Byte-compiled / Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data & Model Artifacts
+artifact/
+saved_models/
+logs/
+*.csv
+*.pkl
+*.dill
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
